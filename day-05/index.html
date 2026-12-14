@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Great Pillar - Weekly Class Timetable</title>
+</head>
+<body>
+
+    <table border="1">
+        <caption>Great Pillar - Weekly Class Timetable</caption>
+        
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Mon</th>
+                <th scope="col">Tue</th>
+                <th scope="col">Wed</th>
+                <th scope="col">Thu</th>
+                <th scope="col">Fri</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <!-- Period 1 -->
+            <tr>
+                <th scope="row">8:00 - 8:40</th>
+                <td>Mathematics</td>
+                <td>English Language</td>
+                <td>Physics</td>
+                <td>Chemistry</td>
+                <td>Civic Education</td>
+            </tr>
+            
+            <!-- Period 2 (Double Period for Chemistry Practical on Monday) -->
+            <tr>
+                <th scope="row">8:40 - 9:20</th>
+                <!-- Stretches down into the next row -->
+                <td rowspan="2">Chemistry Practical</td>
+                <td>Mathematics</td>
+                <td>Biology</td>
+                <td>Economics</td>
+                <td>English Language</td>
+            </tr>
+            
+            <!-- Period 3 (Monday cell is omitted because Chemistry Practical spans into this row) -->
+            <tr>
+                <th scope="row">9:20 - 10:00</th>
+                <td>Geography</td>
+                <td>Further Maths</td>
+                <td>Physics</td>
+                <td>Agricultural Science</td>
+            </tr>
+            
+            <!-- Short Break Row: Stretches across all 6 columns -->
+            <tr>
+                <td colspan="6" align="center"><strong>Short Break</strong></td>
+            </tr>
+            
+            <!-- Period 4 -->
+            <tr>
+                <th scope="row">10:20 - 11:00</th>
+                <td>English Language</td>
+                <td>Biology</td>
+                <td>Civic Education</td>
+                <td>Mathematics</td>
+                <td>Data Processing</td>
+            </tr>
+            
+            <!-- Period 5 -->
+            <tr>
+                <th scope="row">11:00 - 12:00</th>
+                <td>Economics</td>
+                <td>Physics</td>
+                <td>Mathematics</td>
+                <td>English Language</td>
+                <td>Computer Studies</td>
+            </tr>
+        </tbody>
+        
+        <tfoot>
+            <tr>
+                <td colspan="6">School: Great Pillar | Class: SS3 Science (WAEC Preparation)</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

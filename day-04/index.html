@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 04 - HTML Media Page</title>
+</head>
+<body>
+
+    <h1>Welcome to My Media Page</h1>
+
+    <!-- 1. Clickable Image with Figure and Figcaption -->
+    <section>
+        <h2>Featured Image</h2>
+        <figure>
+            <a href="https://wikipedia.org" target="_blank">
+                <img src="images/NOVA.jpg" alt="A beautiful scenic view of mountains during sunset" width="500">
+            </a>
+            <figcaption>Click the image above to explore more scenic photography on Wikipedia.</figcaption>
+        </figure>
+    </section>
+
+    <hr>
+
+    <!-- 2. Audio Element with Fallback Text -->
+    <section>
+        <h2>A GOOD PHONK</h2>
+        <audio controls>
+            <source src="media/ACIDO_III PHONK.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <hr>
+
+    <!-- 3. Local Video Element with Fallback Text -->
+    <section>
+        <h2>Local Video</h2>
+        <video controls width="400">
+            <source src="media/muzan.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <hr>
+
+    <!-- 4. Embedded YouTube Video via iframe -->
+    <section>
+        <h2>Embedded YouTube Video</h2>
+        <iframe 
+            width="560" 
+            height="315" 
+            src="https://www.youtube.com/embed/JGAFyqyOh9Y?si=M-IMf-9vaKL0qTzH" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen>
+        </iframe>
+    </section>
+</html>

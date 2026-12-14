@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+        
+        <fieldset>
+            <legend>Student details</legend>
+
+            <p>
+                <label for="fullname">Full name</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+
+            <p>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password">
+            </p>
+
+            <p>
+                <label for="dob">Date of birth</label>
+                <input type="date" id="dob" name="dob">
+            </p>
+
+            <fieldset>
+                <legend>Gender</legend>
+                
+                <input type="radio" id="gender-male" name="gender" value="male">
+                <label for="gender-male">Male</label>
+
+                <input type="radio" id="gender-female" name="gender" value="female">
+                <label for="gender-female">Female</label>
+
+                <input type="radio" id="gender-other" name="gender" value="other">
+                <label for="gender-other">Other</label>
+            </fieldset>
+
+            <p>
+                <label for="course">Course</label>
+                <select id="course" name="course">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+            </p>
+
+            <fieldset>
+                <legend>Interests</legend>
+                
+                <input type="checkbox" id="interest-coding" name="interests" value="coding">
+                <label for="interest-coding">Coding</label>
+
+                <input type="checkbox" id="interest-design" name="interests" value="design">
+                <label for="interest-design">Design</label>
+
+                <input type="checkbox" id="interest-gaming" name="interests" value="gaming">
+                <label for="interest-gaming">Gaming</label>
+            </fieldset>
+
+            <p>
+                <label for="message">Message</label><br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            </p>
+
+        </fieldset>
+
+        <p>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
