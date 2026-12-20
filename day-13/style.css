@@ -1,0 +1,59 @@
+/* 1. Include padding and border inside element widths */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f4f7fb;
+  margin: 0;
+}
+
+/* 2. Profile Card Box Model */
+.card {
+  width: 320px;
+  margin: 40px auto;          /* Space outside border (centers horizontally) */
+  padding: 24px;              /* Space inside border */
+  border: 1px solid #c5d0e3;  /* Border thickness, style, and color */
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* 3. Round Profile Photo */
+.card img {
+  display: block;
+  max-width: 100%;
+  width: 140px;
+  height: 150px;
+  object-fit: cover;          /* Prevents stretching if photo isn't a perfect square */
+  border-radius: 50%;
+  margin: 0 auto 16px;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 0 0 20px;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+/* 4. Experimenting with Display */
+.links a {
+  /* Try switching between inline, inline-block, and block */
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 4px;
+  background-color: #eef2ff;
+  color: #1e40af;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* 5. Hiding an Element */
+.secret-note {
+  display: none;
+}
